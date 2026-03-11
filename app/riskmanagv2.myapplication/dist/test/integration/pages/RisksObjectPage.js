@@ -1,0 +1,2 @@
+sap.ui.define(["sap/fe/test/ObjectPage"],function(t){"use strict";var e={actions:{},assertions:{}};return new t({appId:"riskmanagv2.myapplication",componentId:"RisksObjectPage",contextPath:"/Risks"},e)});
+//# sourceMappingURL=RisksObjectPage.js.map
